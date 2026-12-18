@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+bin/
+results/
+configs.txt
+.venv/
+.DS_Store
